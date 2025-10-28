@@ -12,7 +12,7 @@ import {
 } from "@/components/ui/sidebar";
 import {
   LayoutDashboard,
-  Transform,
+  Wand2,
   GalleryVertical,
   User,
   Mail,
@@ -47,7 +47,7 @@ export function AppSidebar() {
 
   const menuItems = [
     { href: "/dashboard", icon: <LayoutDashboard />, label: "Dashboard" },
-    { href: "/transform", icon: <Transform />, label: "Transform" },
+    { href: "/transform", icon: <Wand2 />, label: "Transform" },
     { href: "/gallery", icon: <GalleryVertical />, label: "Gallery" },
     { href: "/profile", icon: <User />, label: "Profile" },
     { href: "/contact", icon: <Mail />, label: "Contact" },

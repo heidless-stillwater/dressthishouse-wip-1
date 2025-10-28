@@ -2,7 +2,7 @@
 import { useAuth } from "@/hooks/use-auth";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
-import { Transform } from "lucide-react";
+import { Wand2 } from "lucide-react";
 
 export default function DashboardPage() {
   const { user } = useAuth();
@@ -25,7 +25,7 @@ export default function DashboardPage() {
         </p>
         <Button asChild size="lg" className="mt-6">
             <Link href="/transform">
-                <Transform className="mr-2 h-5 w-5"/>
+                <Wand2 className="mr-2 h-5 w-5"/>
                 Start New Transformation
             </Link>
         </Button>
