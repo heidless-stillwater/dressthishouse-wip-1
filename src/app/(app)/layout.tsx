@@ -1,0 +1,18 @@
+import AuthGuard from '@/components/auth/auth-guard';
+import { AppSidebar } from '@/components/layout/app-sidebar';
+import { SidebarProvider, SidebarInset } from '@/components/ui/sidebar';
+
+export default function AppLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <AuthGuard>
+      <SidebarProvider>
+        <AppSidebar />
+        <SidebarInset>
+          <div className='p-4 sm:p-6 lg:p-8'>
+            {children}
+          </div>
+        </SidebarInset>
+      </SidebarProvider>
+    </AuthGuard>
+  );
+}

@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-before-after",
+      "description": "A living room showing a before and after transformation from a dated style to a modern, bright style.",
+      "imageUrl": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxsaXZpbmclMjByb29tJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzYxNjM4ODI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "living room interior"
+    },
+    {
+      "id": "avatar-placeholder",
+      "description": "A generic placeholder for a user avatar.",
+      "imageUrl": "https://images.unsplash.com/photo-1754920957930-e146600b28d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhYnN0cmFjdCUyMHBlcnNvbnxlbnwwfHx8fDE3NjE1OTEzNTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract person"
+    }
+  ]
 }
